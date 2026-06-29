@@ -1,0 +1,5 @@
+[
+  {"title": "Prepare launch deck", "description": "Finalize slides", "category": "Work", "priority": "High", "deadline": "2026-06-28", "status": "pending", "userId": "demo-user"},
+  {"title": "Buy groceries", "description": "Pick up weekly essentials", "category": "Personal", "priority": "Medium", "deadline": "2026-06-27", "status": "pending", "userId": "demo-user"},
+  {"title": "Review notes", "description": "Revise exam prep notes", "category": "Study", "priority": "High", "deadline": "2026-06-29", "status": "pending", "userId": "demo-user"}
+]
